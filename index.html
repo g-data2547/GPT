@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tamagochi Dev</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div>
+          <p class="app__eyebrow">Seu novo amigo virtual</p>
+          <h1 class="app__title">Tamagochi Dev</h1>
+        </div>
+        <div class="app__status" id="mood">Feliz</div>
+      </header>
+
+      <section class="pet">
+        <div class="pet__scene">
+          <div class="pet__sprite" id="petSprite">
+            <span class="pet__face">◕‿◕</span>
+          </div>
+        </div>
+        <div class="pet__dialog">
+          <p id="message">Olá! Vamos brincar?</p>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat">
+          <div class="stat__label">Fome</div>
+          <div class="stat__bar">
+            <div class="stat__fill" id="hungerFill"></div>
+          </div>
+          <span class="stat__value" id="hungerValue">80</span>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Energia</div>
+          <div class="stat__bar">
+            <div class="stat__fill" id="energyFill"></div>
+          </div>
+          <span class="stat__value" id="energyValue">70</span>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Diversão</div>
+          <div class="stat__bar">
+            <div class="stat__fill" id="funFill"></div>
+          </div>
+          <span class="stat__value" id="funValue">75</span>
+        </div>
+        <div class="stat">
+          <div class="stat__label">Higiene</div>
+          <div class="stat__bar">
+            <div class="stat__fill" id="cleanlinessFill"></div>
+          </div>
+          <span class="stat__value" id="cleanlinessValue">80</span>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button class="action" data-action="feed">Alimentar</button>
+        <button class="action" data-action="play">Brincar</button>
+        <button class="action" data-action="sleep">Dormir</button>
+        <button class="action" data-action="clean">Cuidar</button>
+      </section>
+
+      <section class="log">
+        <h2>Histórico</h2>
+        <ul id="logList"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
